@@ -1,0 +1,10 @@
+# Private keys never belong here
+*.pem
+*.key
+!/keys/connectos.pem
+
+# Large files go into GitHub Releases
+*.iso
+*.img
+*.sfs
+*.cpkg.tar.zst
