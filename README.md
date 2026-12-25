@@ -3,21 +3,25 @@
 Update information for [ConnectOS](https://github.com/Connect55555/ConnectOS),
 an independent Linux distribution built from source.
 
-> **Nothing is published here yet.** There are no packages and no system
-> updates, and `cpkg update` will report that the package list is missing.
-> The package manager is written and tested; system updates are designed but
-> not written.
+**Published:** 13 programs for ConnectOS 0.1.0, and the libraries they need:
+7-Zip, Audacious, feh, GIMP, GParted, Inkscape, Midnight Commander, mpv, Nmap,
+rsync, GNU Screen, Transmission and tree. Get them with `cpkg update` and
+`cpkg install NAME`, or with the Software app from the next beta on.
+
+**Not yet:** updates of ConnectOS itself. They are designed but not written.
 
 ## Layout
 
 | Path | Contents |
 |---|---|
 | `stable/`, `testing/` | One directory per update channel |
-| `stable/index.json` | Signed list of native packages, read by `cpkg` (not published yet) |
+| `stable/index.json` | Signed list of native packages, read by `cpkg` |
 | `stable/system.json` | Signed manifest of system updates (planned) |
 | `releases/` | Release notes |
 | `keys/connectos.pem` | Public key that signs the files above |
 
+Each package is built from source by the recipes in
+[`packages/`](https://github.com/Connect55555/ConnectOS/tree/main/packages).
 Package files and system images are large, so they go into this repository's
 [Releases](https://github.com/Connect55555/ConnectOS-Update/releases), not into
 Git. Their names, sizes and SHA-256 checksums are inside the signed files, so
