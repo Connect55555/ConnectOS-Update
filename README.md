@@ -10,8 +10,8 @@ rsync, GNU Screen, Transmission and tree. Get them with `cpkg update` and
 
 **System updates:** ConnectOS 0.1.0 Aurora Beta 5, for the KDE Plasma and GNOME
 editions. Open **Updates** on an installed ConnectOS, or use `connectos-update`.
-Beta 4 does not have it yet: install "Updates" from its Software app first
-(`cpkg install connectos-updater`).
+Beta 4 does not have it yet: in its Software app, press the refresh button and
+install "Updates" (or `cpkg update` and `cpkg install connectos-updater`).
 
 ## Layout
 
