@@ -6,9 +6,12 @@ an independent Linux distribution built from source.
 **Published:** 13 programs for ConnectOS 0.1.0, and the libraries they need:
 7-Zip, Audacious, feh, GIMP, GParted, Inkscape, Midnight Commander, mpv, Nmap,
 rsync, GNU Screen, Transmission and tree. Get them with `cpkg update` and
-`cpkg install NAME`, or with the Software app from the next beta on.
+`cpkg install NAME`, or with the Software app.
 
-**Not yet:** updates of ConnectOS itself. They are designed but not written.
+**System updates:** ConnectOS 0.1.0 Aurora Beta 5, for the KDE Plasma and GNOME
+editions. Open **Updates** on an installed ConnectOS, or use `connectos-update`.
+Beta 4 does not have it yet: install "Updates" from its Software app first
+(`cpkg install connectos-updater`).
 
 ## Layout
 
@@ -16,7 +19,7 @@ rsync, GNU Screen, Transmission and tree. Get them with `cpkg update` and
 |---|---|
 | `stable/`, `testing/` | One directory per update channel |
 | `stable/index.json` | Signed list of native packages, read by `cpkg` |
-| `stable/system.json` | Signed manifest of system updates (planned) |
+| `stable/system.json` | Signed list of system updates, read by `connectos-update` |
 | `releases/` | Release notes |
 | `keys/connectos.pem` | Public key that signs the files above |
 
